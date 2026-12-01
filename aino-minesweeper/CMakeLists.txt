@@ -11,7 +11,7 @@ if(NOT CMAKE_BUILD_TYPE)
     set(CMAKE_BUILD_TYPE Release)
 endif()
 
-set(AINO_ROOT "${CMAKE_CURRENT_SOURCE_DIR}/../aino-v0.5.4")
+set(AINO_ROOT "${CMAKE_CURRENT_SOURCE_DIR}/../aino-v0.5.5")
 if(NOT EXISTS "${AINO_ROOT}/aino.hpp")
     message(FATAL_ERROR "找不到 aino.hpp：${AINO_ROOT}/aino.hpp")
 endif()

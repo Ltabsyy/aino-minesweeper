@@ -1,6 +1,6 @@
 # aino 扫雷
 
-使用 [aino](../aino-v0.5.4/) 单头文件 UI 库编写的 Windows 扫雷。规则与操作参考 EGE 版扫雷，但交互按本项目的约定重做：
+使用 [aino 0.5.5](../aino-v0.5.5/) 单头文件 UI 库编写的 Windows 扫雷。Windows 文字使用 DirectWrite 软件栅格化（系统 ClearType 参数），GDI 仅作兼容回退。规则与操作参考 EGE 版扫雷，但交互按本项目的约定重做：
 
 - **第一下必为空**：第一次左键翻开时才布雷，点击格及周围 3×3 保证无雷。
 - **按下即触发**：左键、右键都在 `WM_*BUTTONDOWN` 的当帧执行，不等待抬起。
@@ -37,11 +37,11 @@ exe 即可。
 
 ## 构建
 
-需要 Visual Studio 2022/2026 的 C++ 桌面工具链，以及同级的 `aino-v0.5.4` 目录：
+需要 Visual Studio 2022/2026 的 C++ 桌面工具链，以及同级的 `aino-v0.5.5` 目录：
 
 ```text
 workspace/
-├─ aino-v0.5.4/
+├─ aino-v0.5.5/
 │  └─ aino.hpp
 └─ aino-minesweeper/
    ├─ main.cpp

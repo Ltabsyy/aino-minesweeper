@@ -16,7 +16,7 @@ from pathlib import Path
 from PIL import Image
 
 ROOT = Path(__file__).resolve().parents[1]
-AINO_TOOLS = ROOT.parent / "aino-v0.5.4" / "tools"
+AINO_TOOLS = ROOT.parent / "aino-v0.5.5" / "tools"
 sys.path.insert(0, str(AINO_TOOLS))
 import verify_render as vr  # noqa: E402
 
